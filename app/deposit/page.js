@@ -23,7 +23,7 @@ const [popupColor, setPopupColor] = useState("#28a745");
 
       <div className="balance-card">
         <p>Deposit Via Till Number</p>
-        <h1>8808802</h1>
+        <h1>3219840</h1>
         <p>Upload payment screenshot after sending money</p>
       </div>
 
