@@ -173,10 +173,10 @@ align-items:center;
 }
 
 .invest-btn:hover {
-  background: #000;
-  color: linear-gradient(135deg,#D4AF37,#F4D03F);
+  background: white;
+  color: green;
   border: 1px solid;
-  border-color: linear-gradient(135deg,#D4AF37,#F4D03F);
+  border-color: green;
 }
 
 .small-loader {
