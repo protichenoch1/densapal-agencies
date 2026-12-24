@@ -172,6 +172,13 @@ align-items:center;
   cursor:pointer;
 }
 
+.invest-btn:hover {
+  background: #000;
+  color: linear-gradient(135deg,#D4AF37,#F4D03F);
+  border: 1px solid;
+  border-color: linear-gradient(135deg,#D4AF37,#F4D03F);
+}
+
 .small-loader {
   width: 18px;
   height: 18px;
